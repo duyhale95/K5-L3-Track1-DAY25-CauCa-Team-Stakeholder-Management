@@ -13,11 +13,11 @@ flowchart LR
     subgraph Cauca["Team Cauca · phân vai pilot"]
         Hai["Hải · điều phối và chịu trách nhiệm dừng"]
         Duy["Duy · kỹ thuật chatbot"]
-        TV3["Thành viên 3 · kiểm thử và theo dõi"]
+        Bao["Bảo · kiểm thử và theo dõi"]
         Hai --> Duy
-        Duy <-->|"Lỗi và bản sửa"| TV3
+        Duy <-->|"Lỗi và bản sửa"| Bao
     end
-    HocVu["Thiếu ngay · đầu mối học vụ"] <-->|"Đáp án và ngưỡng chuyển tiếp"| TV3
+    HocVu["Thiếu ngay · đầu mối học vụ"] <-->|"Đáp án và ngưỡng chuyển tiếp"| Bao
     BaoMat["Cần trong 6 tháng · hạ tầng và bảo mật"] -->|"Rà truy cập dữ liệu"| Duy
     VanHanh["Cần trong 6 tháng · vận hành"] -->|"Giám sát và ứng trực"| Hai
 ```
