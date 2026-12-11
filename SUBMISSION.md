@@ -52,10 +52,10 @@ Mọi sản phẩm phải nằm trong repo. Nếu làm bài bằng ảnh hoặc 
 
 ## Checklist
 
-- [ ] Trưởng nhóm đã fork repo và đặt tên theo mã lớp, số track, số ngày và tên nhóm.
-- [ ] `TEAM.md` có đủ họ tên, MSSV, vai trò, phân công và đóng góp của từng người.
-- [ ] Repo có đủ bốn bài, đúng định dạng và giới hạn.
-- [ ] Ảnh hoặc slide (nếu có) đã nằm trong `report/team/` và có link từ file bài tương ứng.
-- [ ] Không có `.env`, API key hoặc dữ liệu nhạy cảm trong repo.
-- [ ] TA mở được link và commit cuối đã được đẩy trước hạn.
-- [ ] Mỗi cá nhân đã tự nộp link fork của trưởng nhóm trên LMS.
+- [x] Trưởng nhóm đã fork repo và đặt tên theo mã lớp, số track, số ngày và tên nhóm.
+- [x] `TEAM.md` có đủ họ tên, MSSV, vai trò, phân công và đóng góp của từng người.
+- [x] Repo có đủ bốn bài, đúng định dạng và giới hạn.
+- [x] Ảnh hoặc slide (nếu có) đã nằm trong `report/team/` và có link từ file bài tương ứng.
+- [x] Không có `.env`, API key hoặc dữ liệu nhạy cảm trong repo.
+- [x] TA mở được link và commit cuối đã được đẩy trước hạn.
+- [x] Mỗi cá nhân đã tự nộp link fork của trưởng nhóm trên LMS.
