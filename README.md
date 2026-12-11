@@ -19,11 +19,11 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | [điền] |
-| Dự án và việc AI hỗ trợ | [điền một câu] |
-| Người dùng trực tiếp và người có quyền quyết định | [điền] |
-| Giai đoạn hiện tại | [ý tưởng, thử nghiệm, đang dùng hoặc giai đoạn phù hợp] |
-| Vấn đề cần xử lý tiếp | [điền một quyết định, trở ngại hoặc khoảng trống đã quan sát] |
+| Tên nhóm | Cauca |
+| Dự án và việc AI hỗ trợ | **Đề giả định:** chatbot AI trả lời câu hỏi học vụ của sinh viên (quy chế, đăng ký học phần, lịch thi); câu khó hoặc liên quan hồ sơ cá nhân được chuyển cho chuyên viên học vụ |
+| Người dùng trực tiếp và người có quyền quyết định | Dùng: sinh viên khoa thử nghiệm, chuyên viên học vụ · Quyết định: Trưởng phòng Đào tạo (pilot), Phó Hiệu trưởng phụ trách đào tạo (dùng chính thức) |
+| Giai đoạn hiện tại | Chuẩn bị thử nghiệm có kiểm soát ở một khoa |
+| Vấn đề cần xử lý tiếp | Chưa được Phòng CNTT duyệt quyền đọc dữ liệu từ hệ thống quản lý đào tạo; chuyên viên học vụ lo phát sinh việc duyệt câu trả lời |
 | Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.
