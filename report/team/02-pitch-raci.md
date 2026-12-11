@@ -23,9 +23,9 @@ R thực hiện · A chịu trách nhiệm cuối · C được hỏi trước �
 | Công việc / quyết định | R | A | C | I |
 | --- | --- | --- | --- | --- |
 | Chuẩn bị phạm vi và tiêu chí pilot | Hà Lê Duy | Đoàn Công Hải | Chuyên viên học vụ, Phòng CNTT | Trưởng khoa thử nghiệm |
-| Phê duyệt pilot | Đoàn Công Hải | Trưởng phòng Đào tạo | Trưởng khoa thử nghiệm, Chuyên viên học vụ | Thành viên 3 |
-| Xây và chạy bộ kiểm thử quy chế | Thành viên 3 | Hà Lê Duy | Chuyên viên học vụ | Đoàn Công Hải |
-| Theo dõi pilot và tổng hợp kết quả | Thành viên 3 | Đoàn Công Hải | Chuyên viên học vụ | Trưởng phòng Đào tạo |
+| Phê duyệt pilot | Đoàn Công Hải | Trưởng phòng Đào tạo | Trưởng khoa thử nghiệm, Chuyên viên học vụ | Nguyễn Thiên Bảo |
+| Xây và chạy bộ kiểm thử quy chế | Nguyễn Thiên Bảo | Hà Lê Duy | Chuyên viên học vụ | Đoàn Công Hải |
+| Theo dõi pilot và tổng hợp kết quả | Nguyễn Thiên Bảo | Đoàn Công Hải | Chuyên viên học vụ | Trưởng phòng Đào tạo |
 | Tạm dừng hệ thống | Hà Lê Duy | Đoàn Công Hải | Chuyên viên học vụ (khi thống nhất điều kiện dừng) | Trưởng phòng Đào tạo, Trưởng khoa thử nghiệm |
 | Xin quyết định dùng chính thức | Đoàn Công Hải | Phó Hiệu trưởng phụ trách đào tạo | Trưởng phòng Đào tạo, Phòng CNTT | Trưởng khoa thử nghiệm |
 
